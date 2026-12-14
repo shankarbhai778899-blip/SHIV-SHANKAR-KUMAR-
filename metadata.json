@@ -1,0 +1,6 @@
+{
+  "name": "ShankarBhai",
+  "description": "Smart food and clothes delivery app featuring 10-minute delivery within a 15 km area, UPI/QR & COD payments, live order tracking, and Admin & Delivery Partner management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

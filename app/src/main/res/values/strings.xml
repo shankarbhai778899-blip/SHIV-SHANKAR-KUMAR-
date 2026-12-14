@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ShankarBhai</string>
+    <string name="brand_tagline">खाना हो या कपड़ा, सब कुछ आपके दरवाजे पर!</string>
+    <string name="brand_subtitle">एक ऐप • दो सुविधाएँ • 10 Min Express</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_food">Food</string>
+    <string name="nav_clothes">Clothes</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_account">Account</string>
+    <string name="express_badge">10 Min Delivery</string>
+    <string name="zone_badge">15 KM Zone</string>
+    <string name="cart_title">Your Basket</string>
+    <string name="checkout_button">Proceed to Checkout</string>
+    <string name="place_order_button">Place Order</string>
+    <string name="upi_payment_label">Online Payment (UPI / QR)</string>
+    <string name="cod_payment_label">Cash on Delivery (COD)</string>
+    <string name="admin_portal_title">Admin Account (Owner)</string>
+    <string name="delivery_portal_title">Delivery Partner App</string>
+    <string name="out_of_zone_warning">Selected address exceeds 15 KM delivery limit. Please choose an address within 15 KM.</string>
+</resources>
